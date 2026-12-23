@@ -1,4 +1,4 @@
-<img width="242" height="382" alt="image" src="https://github.com/user-attachments/assets/2ea01633-3205-4bb9-a616-959b8e95fb7c" /># EduManage — Student Management System
+# EduManage — Student Management System
 
 A Next.js student-management MVP with a PostgreSQL database and Prisma ORM.
 
