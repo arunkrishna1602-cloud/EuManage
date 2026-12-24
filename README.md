@@ -26,7 +26,7 @@ A Next.js student-management MVP with a PostgreSQL database and Prisma ORM.
    `npx prisma migrate dev --name init`
 6. Start the application:
    `npm run dev`
-7. Open http://localhost:3001.
+7. Open http://localhost:3002.
 
 ## Environment
 Set `DATABASE_URL` in `.env`, for example:
